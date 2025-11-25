@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Hero */
+.hero {
+    height: 75vh;
+    background: linear-gradient(135deg, #003973, #E5E5BE);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.hero span {
+    color: #ffdd00;
+}
+.btn {
+    padding: 12px 25px;
+    background: #ffdd00;
+    border: none;
+    font-size: 18px;
+    margin-top: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Events Grid */
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.event-card {
+    padding: 20px;
+    background: #eee;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* Schedule */
+.schedule-box {
+    background: #222;
+    color: white;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    width: 80%;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+/* Contact */
+.input-box {
+    display: block;
+    margin: 15px auto;
+    padding: 12px;
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
